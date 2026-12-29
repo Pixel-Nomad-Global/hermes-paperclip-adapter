@@ -53,7 +53,7 @@ test("parseHermesOutput does NOT capture from free-text 'session id: foo' lines"
 });
 
 test("parseHermesOutput ignores interpreter-shutdown noise on exit code 0", () => {
-  // Captured from a real run (2026-07-21) where a cross-grain profile had
+  // Captured from a real run (2026-07-21) where a profile had
   // dead MCP server entries; teardown raced the asyncio event loop close and
   // wrote this to stderr on an otherwise-successful run. Before the fix, the
   // adapter marked this `adapter_failed` despite exit code 0.

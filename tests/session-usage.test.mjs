@@ -1,6 +1,6 @@
 /**
  * parseSessionRow against the row shape `hermes sessions export` emits
- * (fields copied from a real 2026-10-10 Cross Grain test-tenant session).
+ * (fields copied from a real 2026-10-10 test-tenant session).
  */
 import { test } from "node:test";
 import assert from "node:assert/strict";
